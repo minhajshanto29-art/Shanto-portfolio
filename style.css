@@ -1,0 +1,436 @@
+/* =====================================================
+   PORTFOLIO STYLESHEET - Sharif Md. Minhajul Islam Shanto
+   Theme: light with green colors
+   ===================================================== */
+
+
+/* ---------- 1. COLORS & BASIC SETTINGS ---------- */
+/* Change a color here once and it changes everywhere */
+:root {
+    --dark-green: #14452f;
+    --green: #2e7d4f;
+    --light-green: #dff2e5;
+    --pale-green: #f2faf4;
+    --white: #ffffff;
+    --text: #1f2d25;
+    --muted: #5a6b61;
+    --line: #cfe3d6;
+}
+
+/* Remove default spacing and make sizing easy */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 70px; /* so the sticky header does not hide titles */
+}
+
+body {
+    font-family: "Source Sans 3", Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.7;
+    color: var(--text);
+    background: var(--white);
+}
+
+h1, h2, h3 {
+    font-family: "Bricolage Grotesque", Arial, sans-serif;
+    line-height: 1.2;
+    color: var(--dark-green);
+}
+
+a {
+    color: var(--green);
+}
+
+ul {
+    list-style: none;
+}
+
+/* Keyboard users can see where they are */
+a:focus-visible {
+    outline: 3px solid var(--green);
+    outline-offset: 3px;
+}
+
+/* Centers content and limits its width */
+.wrap {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+
+/* ---------- 2. HEADER / NAVBAR ---------- */
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: var(--white);
+    border-bottom: 1px solid var(--line);
+}
+
+.header-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 6px 20px;
+    padding-top: 12px;
+    padding-bottom: 12px;
+}
+
+.logo {
+    font-family: "Bricolage Grotesque", Arial, sans-serif;
+    font-size: 24px;
+    font-weight: 800;
+    color: var(--dark-green);
+    text-decoration: none;
+}
+
+.nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 20px;
+}
+
+.nav a {
+    color: var(--text);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 16px;
+}
+
+.nav a:hover {
+    color: var(--green);
+}
+
+
+/* ---------- 3. BUTTONS ---------- */
+.btn {
+    display: inline-block;
+    padding: 12px 26px;
+    border-radius: 8px;
+    font-weight: 600;
+    text-decoration: none;
+    border: 2px solid var(--dark-green);
+}
+
+.btn-solid {
+    background: var(--dark-green);
+    color: var(--white);
+}
+
+.btn-solid:hover {
+    background: var(--green);
+    border-color: var(--green);
+}
+
+.btn-outline {
+    background: transparent;
+    color: var(--dark-green);
+}
+
+.btn-outline:hover {
+    background: var(--light-green);
+}
+
+.btn-light {
+    background: var(--white);
+    color: var(--dark-green);
+    border-color: var(--white);
+}
+
+.btn-light:hover {
+    background: var(--light-green);
+    border-color: var(--light-green);
+}
+
+
+/* ---------- 4. HERO (top section) ---------- */
+.hero {
+    background: var(--pale-green);
+    padding: 70px 0;
+}
+
+.hero-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.hero-text {
+    flex: 1;
+}
+
+.hero-hello {
+    color: var(--green);
+    font-weight: 600;
+}
+
+.hero h1 {
+    font-size: 46px;
+    font-weight: 800;
+    margin: 6px 0;
+}
+
+.hero h2 {
+    font-size: 26px;
+    font-weight: 500;
+    color: var(--green);
+    margin-bottom: 16px;
+}
+
+.hero-bio {
+    max-width: 520px;
+    margin-bottom: 28px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+/* Photo area: arch shape (rounded on top only) */
+.hero-photo {
+    width: 280px;
+    height: 340px;
+    flex-shrink: 0;
+    background: var(--dark-green);
+    border-radius: 140px 140px 12px 12px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.photo-placeholder {
+    font-family: "Bricolage Grotesque", Arial, sans-serif;
+    font-size: 72px;
+    font-weight: 800;
+    color: var(--light-green);
+}
+
+
+/* ---------- 5. COMMON SECTION STYLES ---------- */
+.section {
+    padding: 70px 0;
+}
+
+/* Every second section gets a light green background */
+.section-tint {
+    background: var(--pale-green);
+}
+
+.section-title {
+    font-size: 34px;
+    margin-bottom: 30px;
+}
+
+.section h3 {
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+
+/* Two columns side by side */
+.two-col {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+/* Three columns (used for services and projects) */
+.grid-3 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+/* A simple white box with a green top border */
+.box {
+    background: var(--white);
+    border: 1px solid var(--line);
+    border-top: 4px solid var(--green);
+    border-radius: 8px;
+    padding: 24px;
+}
+
+
+/* ---------- 6. SMALL TAGS (chips) & LISTS ---------- */
+.chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.chips li {
+    background: var(--light-green);
+    color: var(--dark-green);
+    font-weight: 600;
+    padding: 4px 16px;
+    border-radius: 20px;
+}
+
+.chips.small li {
+    font-size: 14px;
+    padding: 2px 12px;
+}
+
+.plain-list li {
+    padding: 6px 0;
+    border-bottom: 1px solid var(--line);
+}
+
+.plain-list li:last-child {
+    border-bottom: none;
+}
+
+
+/* ---------- 7. EDUCATION TIMELINE ---------- */
+.timeline {
+    border-left: 3px solid var(--green);
+    padding-left: 28px;
+    margin-bottom: 40px;
+}
+
+.timeline-item {
+    position: relative;
+    margin-bottom: 28px;
+}
+
+.timeline-item:last-child {
+    margin-bottom: 0;
+}
+
+/* The round dot on the line */
+.timeline-item::before {
+    content: "";
+    position: absolute;
+    left: -39px;
+    top: 8px;
+    width: 15px;
+    height: 15px;
+    background: var(--white);
+    border: 3px solid var(--green);
+    border-radius: 50%;
+}
+
+.place {
+    font-weight: 600;
+}
+
+.meta {
+    color: var(--muted);
+    font-size: 16px;
+}
+
+.training p + p {
+    margin-top: 2px;
+}
+
+
+/* ---------- 8. SERVICES & PROJECTS ---------- */
+.grid-3 .box p {
+    color: var(--muted);
+}
+
+.text-link {
+    display: inline-block;
+    margin-top: 14px;
+    font-weight: 600;
+}
+
+
+/* ---------- 9. CONTACT ---------- */
+.contact {
+    background: var(--dark-green);
+    color: var(--white);
+}
+
+.contact .section-title {
+    color: var(--white);
+}
+
+.contact-intro {
+    margin-bottom: 24px;
+}
+
+.contact-list {
+    margin-bottom: 30px;
+}
+
+.contact-list li {
+    padding: 8px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.contact-list strong {
+    display: inline-block;
+    width: 90px;
+}
+
+.contact-list a {
+    color: var(--light-green);
+}
+
+
+/* ---------- 10. FOOTER ---------- */
+.site-footer {
+    background: var(--white);
+    border-top: 1px solid var(--line);
+    padding: 20px 0;
+    text-align: center;
+    color: var(--muted);
+    font-size: 15px;
+}
+
+
+/* ---------- 11. MOBILE / TABLET ---------- */
+@media (max-width: 800px) {
+
+    .hero-inner {
+        flex-direction: column-reverse; /* photo first, text below */
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero-bio {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-photo {
+        width: 220px;
+        height: 270px;
+        border-radius: 110px 110px 12px 12px;
+    }
+
+    .two-col,
+    .grid-3 {
+        grid-template-columns: 1fr;
+    }
+
+    .section {
+        padding: 50px 0;
+    }
+}
